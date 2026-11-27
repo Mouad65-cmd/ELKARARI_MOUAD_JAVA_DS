@@ -1,0 +1,6 @@
+out/
+build_jar/
+MANIFEST.MF
+*.class
+.DS_Store
+Thumbs.db
